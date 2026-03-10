@@ -1,4 +1,4 @@
-from typing import TypedDict
+from typing import TypedDict # we need this to give our meme dat strict structure
 import json
 
 # Defines the data structure for a meme template, including metadata, styling, and text placement details.
